@@ -1,3 +1,11 @@
+Agricola adalah aplikasi berbasis web yang dikembangkan menggunakan Laravel sebagai framework utama.
+Aplikasi ini merupakan pengembangan dari proyek tugas Algoritma dan Pemrograman, yang awalnya berbentuk program konsol sederhana untuk mengelola data tanaman.
+Tujuan utama aplikasi ini adalah membantu pemilik kTujuan Pengembangan
+Mengubah sistem pengelolaan kebun berbasis console program menjadi aplikasi berbasis web.
+Mempermudah pemilik kebun dalam memantau data tanaman dan stok produk pertanian.
+Meningkatkan pengalaman pengguna dengan antarmuka yang menarik dan responsif menggunakan Tailwind CSS.
+Menerapkan konsep dasar dari Algoritma & Pemrograman ke dalam konteks framework modern seperti Laravel.ebun dalam mengelola data tanaman, benih, pupuk, serta hasil panen secara lebih efisien dan terstruktur melalui tampilan web interaktif.
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
